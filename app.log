@@ -1,0 +1,719 @@
+[2025-07-14 19:26:27,232] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-14 19:26:30,539] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-14 19:26:57,848] [INFO] [myapp.pinecone] [50] Upserted 8 vectors to Pinecone.
+[2025-07-14 19:26:57,869] [INFO] [django.server] "POST /api/upload/ HTTP/1.1" 200 65
+[2025-07-14 19:28:11,015] [INFO] [django.utils.autoreload] /home/asus/Downloads/project_new/backend/myapp/qa_utils.py changed, reloading.
+[2025-07-14 19:28:12,835] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-14 19:28:20,301] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-14 19:28:47,583] [INFO] [myapp] Processing query: 'about janak study ' for PDF ID: 50
+[2025-07-14 19:28:49,053] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 135
+[2025-07-14 19:30:05,974] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-14 19:30:29,430] [INFO] [myapp] Processing query: 'about janak study ' for PDF ID: 50
+[2025-07-14 19:30:29,431] [INFO] [myapp] Generating answer for query: 'about janak study '
+[2025-07-14 19:30:29,431] [INFO] [myapp] Starting semantic search for query: 'about janak study ' on PDF ID: 50
+[2025-07-14 19:30:31,073] [INFO] [myapp] Semantic search completed. Found 0 matches.
+[2025-07-14 19:30:31,073] [INFO] [myapp] Extracted 0 usable context chunks.
+[2025-07-14 19:30:31,073] [WARNING] [myapp] No relevant chunks found for answer generation.
+[2025-07-14 19:30:31,073] [INFO] [myapp] Answer generation complete.
+[2025-07-14 19:30:31,075] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 135
+[2025-07-14 19:31:05,165] [INFO] [myapp] Processing query: 'when did janak passed class 12 from morning glory ' for PDF ID: 50
+[2025-07-14 19:31:05,165] [INFO] [myapp] Generating answer for query: 'when did janak passed class 12 from morning glory '
+[2025-07-14 19:31:05,166] [INFO] [myapp] Starting semantic search for query: 'when did janak passed class 12 from morning glory ' on PDF ID: 50
+[2025-07-14 19:31:07,219] [INFO] [myapp] Semantic search completed. Found 0 matches.
+[2025-07-14 19:31:07,220] [INFO] [myapp] Extracted 0 usable context chunks.
+[2025-07-14 19:31:07,220] [WARNING] [myapp] No relevant chunks found for answer generation.
+[2025-07-14 19:31:07,220] [INFO] [myapp] Answer generation complete.
+[2025-07-14 19:31:07,221] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 199
+[2025-07-14 19:32:13,054] [INFO] [myapp] Processing query: 'about professional experineced  ' for PDF ID: 50
+[2025-07-14 19:32:13,054] [INFO] [myapp] Generating answer for query: 'about professional experineced  '
+[2025-07-14 19:32:13,054] [INFO] [myapp] Starting semantic search for query: 'about professional experineced  ' on PDF ID: 50
+[2025-07-14 19:32:15,336] [INFO] [myapp] Semantic search completed. Found 0 matches.
+[2025-07-14 19:32:15,336] [INFO] [myapp] Extracted 0 usable context chunks.
+[2025-07-14 19:32:15,336] [WARNING] [myapp] No relevant chunks found for answer generation.
+[2025-07-14 19:32:15,336] [INFO] [myapp] Answer generation complete.
+[2025-07-14 19:32:15,337] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 163
+[2025-07-14 19:37:26,045] [INFO] [django.utils.autoreload] /home/asus/Downloads/project_new/backend/myapp/pinecone.py changed, reloading.
+[2025-07-14 19:37:27,063] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-14 19:37:30,156] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-14 19:37:55,421] [INFO] [myapp.pinecone] [51] Starting upsert...
+[2025-07-14 19:37:55,422] [INFO] [myapp.pinecone] [51] 6 valid chunks to embed.
+[2025-07-14 19:37:56,415] [INFO] [myapp.pinecone] [51] Embeddings generated in 0.99s.
+[2025-07-14 19:38:00,710] [INFO] [myapp.pinecone] [51] Upserted 6 vectors in 4.29s (total time: 5.29s).
+[2025-07-14 19:38:00,727] [INFO] [django.server] "POST /api/upload/ HTTP/1.1" 200 65
+[2025-07-14 19:39:09,956] [INFO] [django.utils.autoreload] /home/asus/Downloads/project_new/backend/myapp/qa_utils.py changed, reloading.
+[2025-07-14 19:39:11,634] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-14 19:39:26,545] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-14 19:39:56,748] [INFO] [myapp] 📥 Processing user query: 'about professional experineced  ' for PDF ID: 51
+[2025-07-14 19:39:56,748] [INFO] [myapp] ⚙️ Generating answer for query: 'about professional experineced  '
+[2025-07-14 19:39:56,748] [INFO] [myapp] 🔍 Starting semantic search for query: 'about professional experineced  ' on PDF ID: 51
+[2025-07-14 19:39:58,159] [INFO] [myapp] ✅ Found 0 relevant matches.
+[2025-07-14 19:39:58,160] [INFO] [myapp] 📚 Extracted 0 usable chunks.
+[2025-07-14 19:39:58,160] [WARNING] [myapp] ⚠️ No relevant context chunks found.
+[2025-07-14 19:39:58,160] [INFO] [myapp] 📤 Final answer ready.
+[2025-07-14 19:39:58,161] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 174
+[2025-07-14 19:40:21,007] [INFO] [myapp] 📥 Processing user query: 'about professional experineced  of janak raj ojha ' for PDF ID: 51
+[2025-07-14 19:40:21,007] [INFO] [myapp] ⚙️ Generating answer for query: 'about professional experineced  of janak raj ojha '
+[2025-07-14 19:40:21,007] [INFO] [myapp] 🔍 Starting semantic search for query: 'about professional experineced  of janak raj ojha ' on PDF ID: 51
+[2025-07-14 19:40:21,673] [INFO] [myapp] ✅ Found 0 relevant matches.
+[2025-07-14 19:40:21,674] [INFO] [myapp] 📚 Extracted 0 usable chunks.
+[2025-07-14 19:40:21,674] [WARNING] [myapp] ⚠️ No relevant context chunks found.
+[2025-07-14 19:40:21,674] [INFO] [myapp] 📤 Final answer ready.
+[2025-07-14 19:40:21,674] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 210
+[2025-07-14 19:41:08,289] [INFO] [myapp] 📥 Processing user query: 'from which college janak persuying B.Tech Computer Science & Engineering ' for PDF ID: 51
+[2025-07-14 19:41:08,289] [INFO] [myapp] ⚙️ Generating answer for query: 'from which college janak persuying B.Tech Computer Science & Engineering '
+[2025-07-14 19:41:08,289] [INFO] [myapp] 🔍 Starting semantic search for query: 'from which college janak persuying B.Tech Computer Science & Engineering ' on PDF ID: 51
+[2025-07-14 19:41:09,456] [INFO] [myapp] ✅ Found 0 relevant matches.
+[2025-07-14 19:41:09,456] [INFO] [myapp] 📚 Extracted 0 usable chunks.
+[2025-07-14 19:41:09,456] [WARNING] [myapp] ⚠️ No relevant context chunks found.
+[2025-07-14 19:41:09,456] [INFO] [myapp] 📤 Final answer ready.
+[2025-07-14 19:41:09,457] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 256
+[2025-07-14 19:41:22,234] [INFO] [django.utils.autoreload] /home/asus/Downloads/project_new/backend/myapp/qa_utils.py changed, reloading.
+[2025-07-14 19:41:23,271] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-14 19:41:57,786] [INFO] [myapp] 📥 Processing user query: 'from which college janak persuying B.Tech Computer Science & Engineering ' for PDF ID: 51
+[2025-07-14 19:41:57,786] [INFO] [myapp] ⚙️ Generating answer for query: 'from which college janak persuying B.Tech Computer Science & Engineering '
+[2025-07-14 19:41:57,787] [INFO] [myapp] 🔍 Starting semantic search for query: 'from which college janak persuying B.Tech Computer Science & Engineering ' on PDF ID: 51
+[2025-07-14 19:42:00,731] [INFO] [myapp] ✅ Found 0 relevant matches.
+[2025-07-14 19:42:00,731] [INFO] [myapp] 📚 Extracted 0 usable chunks.
+[2025-07-14 19:42:00,731] [WARNING] [myapp] ⚠️ No relevant context chunks found.
+[2025-07-14 19:42:00,731] [INFO] [myapp] 📤 Final answer ready.
+[2025-07-14 19:42:00,732] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 256
+[2025-07-14 19:44:00,969] [INFO] [myapp] 📥 Processing user query: 'What is the full name of the candidate? ' for PDF ID: 51
+[2025-07-14 19:44:00,969] [INFO] [myapp] ⚙️ Generating answer for query: 'What is the full name of the candidate? '
+[2025-07-14 19:44:00,969] [INFO] [myapp] 🔍 Starting semantic search for query: 'What is the full name of the candidate? ' on PDF ID: 51
+[2025-07-14 19:44:03,506] [INFO] [myapp] ✅ Found 0 relevant matches.
+[2025-07-14 19:44:03,507] [INFO] [myapp] 📚 Extracted 0 usable chunks.
+[2025-07-14 19:44:03,507] [WARNING] [myapp] ⚠️ No relevant context chunks found.
+[2025-07-14 19:44:03,507] [INFO] [myapp] 📤 Final answer ready.
+[2025-07-14 19:44:03,507] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 190
+[2025-07-14 19:45:23,201] [INFO] [myapp] 📥 Processing user query: 'What is the ChatApp using DeepSeek model and how does it work? ' for PDF ID: 51
+[2025-07-14 19:45:23,201] [INFO] [myapp] ⚙️ Generating answer for query: 'What is the ChatApp using DeepSeek model and how does it work? '
+[2025-07-14 19:45:23,201] [INFO] [myapp] 🔍 Starting semantic search for query: 'What is the ChatApp using DeepSeek model and how does it work? ' on PDF ID: 51
+[2025-07-14 19:45:25,016] [INFO] [myapp] ✅ Found 0 relevant matches.
+[2025-07-14 19:45:25,017] [INFO] [myapp] 📚 Extracted 0 usable chunks.
+[2025-07-14 19:45:25,017] [WARNING] [myapp] ⚠️ No relevant context chunks found.
+[2025-07-14 19:45:25,017] [INFO] [myapp] 📤 Final answer ready.
+[2025-07-14 19:45:25,018] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 236
+[2025-07-14 19:46:31,194] [INFO] [myapp.pinecone] [52] Starting upsert...
+[2025-07-14 19:46:31,199] [INFO] [myapp.pinecone] [52] 58 valid chunks to embed.
+[2025-07-14 19:46:41,332] [INFO] [myapp.pinecone] [52] Embeddings generated in 10.13s.
+[2025-07-14 19:46:48,682] [INFO] [myapp.pinecone] [52] Upserted 58 vectors in 7.35s (total time: 17.49s).
+[2025-07-14 19:46:48,778] [INFO] [django.server] "POST /api/upload/ HTTP/1.1" 200 65
+[2025-07-14 19:47:16,655] [INFO] [myapp] 📥 Processing user query: 'What did th btech cse 85h sem exam ' for PDF ID: 51
+[2025-07-14 19:47:16,655] [INFO] [myapp] ⚙️ Generating answer for query: 'What did th btech cse 85h sem exam '
+[2025-07-14 19:47:16,655] [INFO] [myapp] 🔍 Starting semantic search for query: 'What did th btech cse 85h sem exam ' on PDF ID: 51
+[2025-07-14 19:47:17,196] [INFO] [myapp] ✅ Found 0 relevant matches.
+[2025-07-14 19:47:17,196] [INFO] [myapp] 📚 Extracted 0 usable chunks.
+[2025-07-14 19:47:17,196] [WARNING] [myapp] ⚠️ No relevant context chunks found.
+[2025-07-14 19:47:17,196] [INFO] [myapp] 📤 Final answer ready.
+[2025-07-14 19:47:17,197] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 180
+[2025-07-14 19:47:24,660] [INFO] [myapp] 📥 Processing user query: 'What did th btech cse 85h sem exam ' for PDF ID: 52
+[2025-07-14 19:47:24,661] [INFO] [myapp] ⚙️ Generating answer for query: 'What did th btech cse 85h sem exam '
+[2025-07-14 19:47:24,661] [INFO] [myapp] 🔍 Starting semantic search for query: 'What did th btech cse 85h sem exam ' on PDF ID: 52
+[2025-07-14 19:47:25,233] [INFO] [myapp] ✅ Found 0 relevant matches.
+[2025-07-14 19:47:25,233] [INFO] [myapp] 📚 Extracted 0 usable chunks.
+[2025-07-14 19:47:25,233] [WARNING] [myapp] ⚠️ No relevant context chunks found.
+[2025-07-14 19:47:25,233] [INFO] [myapp] 📤 Final answer ready.
+[2025-07-14 19:47:25,234] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 180
+[2025-07-14 19:47:44,408] [INFO] [myapp] 📥 Processing user query: 'What did th btech cse 8th semister exam data ' for PDF ID: 52
+[2025-07-14 19:47:44,408] [INFO] [myapp] ⚙️ Generating answer for query: 'What did th btech cse 8th semister exam data '
+[2025-07-14 19:47:44,408] [INFO] [myapp] 🔍 Starting semantic search for query: 'What did th btech cse 8th semister exam data ' on PDF ID: 52
+[2025-07-14 19:47:44,960] [INFO] [myapp] ✅ Found 0 relevant matches.
+[2025-07-14 19:47:44,960] [INFO] [myapp] 📚 Extracted 0 usable chunks.
+[2025-07-14 19:47:44,960] [WARNING] [myapp] ⚠️ No relevant context chunks found.
+[2025-07-14 19:47:44,960] [INFO] [myapp] 📤 Final answer ready.
+[2025-07-14 19:47:44,960] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 200
+[2025-07-14 19:48:00,504] [INFO] [myapp] 📥 Processing user query: 'What did th btech cse 8th semister exam data of cryptography and network security ' for PDF ID: 52
+[2025-07-14 19:48:00,504] [INFO] [myapp] ⚙️ Generating answer for query: 'What did th btech cse 8th semister exam data of cryptography and network security '
+[2025-07-14 19:48:00,504] [INFO] [myapp] 🔍 Starting semantic search for query: 'What did th btech cse 8th semister exam data of cryptography and network security ' on PDF ID: 52
+[2025-07-14 19:48:01,188] [INFO] [myapp] ✅ Found 0 relevant matches.
+[2025-07-14 19:48:01,191] [INFO] [myapp] 📚 Extracted 0 usable chunks.
+[2025-07-14 19:48:01,191] [WARNING] [myapp] ⚠️ No relevant context chunks found.
+[2025-07-14 19:48:01,191] [INFO] [myapp] 📤 Final answer ready.
+[2025-07-14 19:48:01,192] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 274
+[2025-07-15 16:39:01,962] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-15 16:39:22,985] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-15 16:40:47,376] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-15 16:42:08,838] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-15 16:44:18,838] [ERROR] [django.request] Internal Server Error: /api/upload/
+Traceback (most recent call last):
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/django/views/decorators/csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/rest_framework/decorators.py", line 50, in handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/myapp/views.py", line 203, in upload_pdfs
+    chunks, _ = upsert_to_pinecone(pdf_instance.id, full_text)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/myapp/pinecone.py", line 52, in upsert_to_pinecone
+    index.upsert(vectors=vectors)
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/pinecone/utils/error_handling.py", line 30, in inner_func
+    raise e from e
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/pinecone/utils/error_handling.py", line 15, in inner_func
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/pinecone/db_data/index.py", line 212, in upsert
+    return self._upsert_batch(vectors, namespace, _check_type, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/pinecone/db_data/index.py", line 238, in _upsert_batch
+    return self._vector_api.upsert_vectors(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/pinecone/openapi_support/endpoint.py", line 102, in __call__
+    return self.callable(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/pinecone/core/openapi/db_data/api/vector_operations_api.py", line 675, in __upsert_vectors
+    return self.call_with_http_info(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/pinecone/openapi_support/endpoint.py", line 134, in call_with_http_info
+    return self.api_client.call_api(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/pinecone/openapi_support/api_client.py", line 306, in call_api
+    return self.__call_api(
+           ^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/pinecone/openapi_support/api_client.py", line 182, in __call_api
+    raise e
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/pinecone/openapi_support/api_client.py", line 170, in __call_api
+    response_data = self.request(
+                    ^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/pinecone/openapi_support/api_client.py", line 386, in request
+    return self.rest_client.POST(
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/pinecone/openapi_support/rest_utils.py", line 146, in POST
+    return self.request(
+           ^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/pinecone/openapi_support/rest_urllib3.py", line 267, in request
+    return raise_exceptions_or_return(r)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/pinecone/openapi_support/rest_utils.py", line 49, in raise_exceptions_or_return
+    raise PineconeApiException(http_resp=r)
+pinecone.exceptions.exceptions.PineconeApiException: (400)
+Reason: Bad Request
+HTTP response headers: HTTPHeaderDict({'Date': 'Tue, 15 Jul 2025 16:44:15 GMT', 'Content-Type': 'application/json', 'Content-Length': '102', 'Connection': 'keep-alive', 'x-pinecone-request-latency-ms': '20680', 'x-pinecone-request-id': '5859689738982872910', 'x-envoy-upstream-service-time': '34', 'server': 'envoy'})
+HTTP response body: {"code":3,"message":"Vector dimension 384 does not match the dimension of the index 768","details":[]}
+
+[2025-07-15 16:44:18,841] [ERROR] [django.server] "POST /api/upload/ HTTP/1.1" 500 277339
+[2025-07-15 16:44:29,782] [INFO] [django.utils.autoreload] /home/asus/Downloads/project_new/backend/myapp/pinecone.py changed, reloading.
+[2025-07-15 16:44:31,304] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-15 16:45:19,134] [INFO] [django.utils.autoreload] /home/asus/Downloads/project_new/backend/myapp/pinecone.py changed, reloading.
+[2025-07-15 16:45:20,466] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-15 16:48:08,887] [INFO] [django.server] "POST /api/upload/ HTTP/1.1" 200 65
+[2025-07-15 16:48:26,354] [INFO] [myapp] 📥 Processing user query: 'What databases and tools does Janak mention under data-related skills? ' for PDF ID: 54
+[2025-07-15 16:48:26,354] [INFO] [myapp] ⚙️ Generating answer for query: 'What databases and tools does Janak mention under data-related skills? '
+[2025-07-15 16:48:26,354] [INFO] [myapp] 🔍 Starting semantic search for query: 'What databases and tools does Janak mention under data-related skills? ' on PDF ID: 54
+[2025-07-15 16:48:27,357] [INFO] [myapp] ✅ Found 8 relevant matches.
+[2025-07-15 16:48:27,357] [INFO] [myapp] 📚 Extracted 8 usable chunks.
+[2025-07-15 16:48:31,561] [INFO] [myapp] ✅ Gemini returned a response.
+[2025-07-15 16:48:31,561] [INFO] [myapp] 📤 Final answer ready.
+[2025-07-15 16:48:31,562] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 294
+[2025-07-15 16:48:59,715] [INFO] [myapp] 📥 Processing user query: 'explain about janak? ' for PDF ID: 54
+[2025-07-15 16:48:59,715] [INFO] [myapp] ⚙️ Generating answer for query: 'explain about janak? '
+[2025-07-15 16:48:59,715] [INFO] [myapp] 🔍 Starting semantic search for query: 'explain about janak? ' on PDF ID: 54
+[2025-07-15 16:49:00,331] [INFO] [myapp] ✅ Found 8 relevant matches.
+[2025-07-15 16:49:00,331] [INFO] [myapp] 📚 Extracted 8 usable chunks.
+[2025-07-15 16:49:03,305] [INFO] [myapp] ✅ Gemini returned a response.
+[2025-07-15 16:49:03,305] [INFO] [myapp] 📤 Final answer ready.
+[2025-07-15 16:49:03,306] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 1338
+[2025-07-15 16:55:05,602] [INFO] [django.utils.autoreload] /home/asus/Downloads/project_new/backend/myapp/qa_utils.py changed, reloading.
+[2025-07-15 16:55:08,968] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-15 17:03:15,817] [INFO] [myapp] 📥 Processing user query: 'explain about janak? ' for PDF ID: 54
+[2025-07-15 17:03:15,817] [INFO] [myapp] ⚙️ Generating answer for query: 'explain about janak? '
+[2025-07-15 17:03:15,818] [INFO] [myapp] 🔍 Starting semantic search for query: 'explain about janak? ' on PDF ID: 54
+[2025-07-15 17:03:18,321] [INFO] [myapp] ✅ Found 8 relevant matches.
+[2025-07-15 17:03:18,321] [INFO] [myapp] 📚 Extracted 8 usable chunks.
+[2025-07-15 17:03:23,027] [INFO] [myapp] ✅ Gemini returned a response.
+[2025-07-15 17:03:23,028] [INFO] [myapp] 📤 Final answer ready.
+[2025-07-15 17:03:23,030] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 1154
+[2025-07-15 17:05:35,124] [INFO] [myapp] 📥 Processing user query: 'What is the main topic of the uploaded document?' for PDF ID: 54
+[2025-07-15 17:05:35,124] [INFO] [myapp] ⚙️ Generating answer for query: 'What is the main topic of the uploaded document?'
+[2025-07-15 17:05:35,124] [INFO] [myapp] 🔍 Starting semantic search for query: 'What is the main topic of the uploaded document?' on PDF ID: 54
+[2025-07-15 17:05:38,315] [INFO] [myapp] ✅ Found 8 relevant matches.
+[2025-07-15 17:05:38,315] [INFO] [myapp] 📚 Extracted 8 usable chunks.
+[2025-07-15 17:05:39,453] [INFO] [myapp] ✅ Gemini returned a response.
+[2025-07-15 17:05:39,454] [INFO] [myapp] 📤 Final answer ready.
+[2025-07-15 17:05:39,455] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 496
+[2025-07-15 17:06:09,926] [INFO] [myapp] 📥 Processing user query: 'Who is the author or publisher mentioned in the document?' for PDF ID: 54
+[2025-07-15 17:06:09,926] [INFO] [myapp] ⚙️ Generating answer for query: 'Who is the author or publisher mentioned in the document?'
+[2025-07-15 17:06:09,926] [INFO] [myapp] 🔍 Starting semantic search for query: 'Who is the author or publisher mentioned in the document?' on PDF ID: 54
+[2025-07-15 17:06:10,579] [INFO] [myapp] ✅ Found 8 relevant matches.
+[2025-07-15 17:06:10,579] [INFO] [myapp] 📚 Extracted 8 usable chunks.
+[2025-07-15 17:06:11,288] [INFO] [myapp] ✅ Gemini returned a response.
+[2025-07-15 17:06:11,288] [INFO] [myapp] 📤 Final answer ready.
+[2025-07-15 17:06:11,289] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 194
+[2025-07-15 17:07:26,180] [INFO] [myapp] 📥 Processing user query: 'What’s the candidate’s CGPA and university?' for PDF ID: 54
+[2025-07-15 17:07:26,181] [INFO] [myapp] ⚙️ Generating answer for query: 'What’s the candidate’s CGPA and university?'
+[2025-07-15 17:07:26,181] [INFO] [myapp] 🔍 Starting semantic search for query: 'What’s the candidate’s CGPA and university?' on PDF ID: 54
+[2025-07-15 17:07:27,772] [INFO] [myapp] ✅ Found 8 relevant matches.
+[2025-07-15 17:07:27,772] [INFO] [myapp] 📚 Extracted 8 usable chunks.
+[2025-07-15 17:07:28,997] [INFO] [myapp] ✅ Gemini returned a response.
+[2025-07-15 17:07:28,998] [INFO] [myapp] 📤 Final answer ready.
+[2025-07-15 17:07:28,999] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 379
+[2025-07-15 17:08:41,420] [INFO] [myapp] 📥 Processing user query: 'Which programming languages does the resume list?' for PDF ID: 54
+[2025-07-15 17:08:41,421] [INFO] [myapp] ⚙️ Generating answer for query: 'Which programming languages does the resume list?'
+[2025-07-15 17:08:41,421] [INFO] [myapp] 🔍 Starting semantic search for query: 'Which programming languages does the resume list?' on PDF ID: 54
+[2025-07-15 17:08:43,411] [INFO] [myapp] ✅ Found 8 relevant matches.
+[2025-07-15 17:08:43,412] [INFO] [myapp] 📚 Extracted 8 usable chunks.
+[2025-07-15 17:08:44,357] [INFO] [myapp] ✅ Gemini returned a response.
+[2025-07-15 17:08:44,357] [INFO] [myapp] 📤 Final answer ready.
+[2025-07-15 17:08:44,358] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 222
+[2025-07-15 17:09:12,888] [INFO] [myapp] 📥 Processing user query: 'Name two hobbies mentioned in the resume.' for PDF ID: 54
+[2025-07-15 17:09:12,889] [INFO] [myapp] ⚙️ Generating answer for query: 'Name two hobbies mentioned in the resume.'
+[2025-07-15 17:09:12,889] [INFO] [myapp] 🔍 Starting semantic search for query: 'Name two hobbies mentioned in the resume.' on PDF ID: 54
+[2025-07-15 17:09:13,642] [INFO] [myapp] ✅ Found 8 relevant matches.
+[2025-07-15 17:09:13,642] [INFO] [myapp] 📚 Extracted 8 usable chunks.
+[2025-07-15 17:09:14,457] [INFO] [myapp] ✅ Gemini returned a response.
+[2025-07-15 17:09:14,458] [INFO] [myapp] 📤 Final answer ready.
+[2025-07-15 17:09:14,459] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 194
+[2025-07-15 17:09:33,839] [INFO] [myapp] 📥 Processing user query: 'Where did the candidate intern?' for PDF ID: 54
+[2025-07-15 17:09:33,839] [INFO] [myapp] ⚙️ Generating answer for query: 'Where did the candidate intern?'
+[2025-07-15 17:09:33,840] [INFO] [myapp] 🔍 Starting semantic search for query: 'Where did the candidate intern?' on PDF ID: 54
+[2025-07-15 17:09:34,937] [INFO] [myapp] ✅ Found 8 relevant matches.
+[2025-07-15 17:09:34,937] [INFO] [myapp] 📚 Extracted 8 usable chunks.
+[2025-07-15 17:09:37,802] [INFO] [myapp] ✅ Gemini returned a response.
+[2025-07-15 17:09:37,802] [INFO] [myapp] 📤 Final answer ready.
+[2025-07-15 17:09:37,803] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 163
+[2025-07-15 17:10:12,812] [INFO] [myapp] 📥 Processing user query: 'List three technologies used in their projects.' for PDF ID: 54
+[2025-07-15 17:10:12,812] [INFO] [myapp] ⚙️ Generating answer for query: 'List three technologies used in their projects.'
+[2025-07-15 17:10:12,812] [INFO] [myapp] 🔍 Starting semantic search for query: 'List three technologies used in their projects.' on PDF ID: 54
+[2025-07-15 17:10:13,439] [INFO] [myapp] ✅ Found 8 relevant matches.
+[2025-07-15 17:10:13,439] [INFO] [myapp] 📚 Extracted 8 usable chunks.
+[2025-07-15 17:10:14,873] [INFO] [myapp] ✅ Gemini returned a response.
+[2025-07-15 17:10:14,873] [INFO] [myapp] 📤 Final answer ready.
+[2025-07-15 17:10:14,874] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 414
+[2025-07-15 17:10:58,550] [INFO] [myapp] 📥 Processing user query: 'Describe one of the candidate’s projects and its tech stack.' for PDF ID: 54
+[2025-07-15 17:10:58,551] [INFO] [myapp] ⚙️ Generating answer for query: 'Describe one of the candidate’s projects and its tech stack.'
+[2025-07-15 17:10:58,551] [INFO] [myapp] 🔍 Starting semantic search for query: 'Describe one of the candidate’s projects and its tech stack.' on PDF ID: 54
+[2025-07-15 17:10:59,141] [INFO] [myapp] ✅ Found 8 relevant matches.
+[2025-07-15 17:10:59,141] [INFO] [myapp] 📚 Extracted 8 usable chunks.
+[2025-07-15 17:11:00,547] [INFO] [myapp] ✅ Gemini returned a response.
+[2025-07-15 17:11:00,547] [INFO] [myapp] 📤 Final answer ready.
+[2025-07-15 17:11:00,548] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 517
+[2025-07-15 17:11:41,905] [INFO] [myapp] 📥 Processing user query: 'What AI/ML tools and libraries does the candidate know?' for PDF ID: 54
+[2025-07-15 17:11:41,906] [INFO] [myapp] ⚙️ Generating answer for query: 'What AI/ML tools and libraries does the candidate know?'
+[2025-07-15 17:11:41,906] [INFO] [myapp] 🔍 Starting semantic search for query: 'What AI/ML tools and libraries does the candidate know?' on PDF ID: 54
+[2025-07-15 17:11:42,631] [INFO] [myapp] ✅ Found 8 relevant matches.
+[2025-07-15 17:11:42,632] [INFO] [myapp] 📚 Extracted 8 usable chunks.
+[2025-07-15 17:11:44,364] [INFO] [myapp] ✅ Gemini returned a response.
+[2025-07-15 17:11:44,364] [INFO] [myapp] 📤 Final answer ready.
+[2025-07-15 17:11:44,365] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 548
+[2025-07-15 17:12:19,336] [INFO] [myapp] 📥 Processing user query: 'What was the focus or outcome of their Machine Learning Developer internship?' for PDF ID: 54
+[2025-07-15 17:12:19,336] [INFO] [myapp] ⚙️ Generating answer for query: 'What was the focus or outcome of their Machine Learning Developer internship?'
+[2025-07-15 17:12:19,336] [INFO] [myapp] 🔍 Starting semantic search for query: 'What was the focus or outcome of their Machine Learning Developer internship?' on PDF ID: 54
+[2025-07-15 17:12:20,002] [INFO] [myapp] ✅ Found 8 relevant matches.
+[2025-07-15 17:12:20,002] [INFO] [myapp] 📚 Extracted 8 usable chunks.
+[2025-07-15 17:12:21,125] [INFO] [myapp] ✅ Gemini returned a response.
+[2025-07-15 17:12:21,125] [INFO] [myapp] 📤 Final answer ready.
+[2025-07-15 17:12:21,126] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 419
+[2025-07-15 17:12:59,584] [INFO] [myapp] 📥 Processing user query: 'Which educational institutions did the candidate attend in Nepal?' for PDF ID: 54
+[2025-07-15 17:12:59,584] [INFO] [myapp] ⚙️ Generating answer for query: 'Which educational institutions did the candidate attend in Nepal?'
+[2025-07-15 17:12:59,584] [INFO] [myapp] 🔍 Starting semantic search for query: 'Which educational institutions did the candidate attend in Nepal?' on PDF ID: 54
+[2025-07-15 17:13:00,239] [INFO] [myapp] ✅ Found 8 relevant matches.
+[2025-07-15 17:13:00,239] [INFO] [myapp] 📚 Extracted 8 usable chunks.
+[2025-07-15 17:13:04,016] [INFO] [myapp] ✅ Gemini returned a response.
+[2025-07-15 17:13:04,017] [INFO] [myapp] 📤 Final answer ready.
+[2025-07-15 17:13:04,018] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 314
+[2025-07-15 17:13:29,356] [INFO] [myapp] 📥 Processing user query: 'What Gen AI or RAG-related skills does the resume highlight?' for PDF ID: 54
+[2025-07-15 17:13:29,356] [INFO] [myapp] ⚙️ Generating answer for query: 'What Gen AI or RAG-related skills does the resume highlight?'
+[2025-07-15 17:13:29,356] [INFO] [myapp] 🔍 Starting semantic search for query: 'What Gen AI or RAG-related skills does the resume highlight?' on PDF ID: 54
+[2025-07-15 17:13:29,937] [INFO] [myapp] ✅ Found 8 relevant matches.
+[2025-07-15 17:13:29,938] [INFO] [myapp] 📚 Extracted 8 usable chunks.
+[2025-07-15 17:13:31,082] [INFO] [myapp] ✅ Gemini returned a response.
+[2025-07-15 17:13:31,083] [INFO] [myapp] 📤 Final answer ready.
+[2025-07-15 17:13:31,084] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 393
+[2025-07-15 17:14:04,144] [INFO] [myapp] 📥 Processing user query: 'How does the candidate’s internship experience reflect their capabilities in AI-driven education solutions' for PDF ID: 54
+[2025-07-15 17:14:04,145] [INFO] [myapp] ⚙️ Generating answer for query: 'How does the candidate’s internship experience reflect their capabilities in AI-driven education solutions'
+[2025-07-15 17:14:04,145] [INFO] [myapp] 🔍 Starting semantic search for query: 'How does the candidate’s internship experience reflect their capabilities in AI-driven education solutions' on PDF ID: 54
+[2025-07-15 17:14:04,791] [INFO] [myapp] ✅ Found 8 relevant matches.
+[2025-07-15 17:14:04,792] [INFO] [myapp] 📚 Extracted 8 usable chunks.
+[2025-07-15 17:14:05,881] [INFO] [myapp] ✅ Gemini returned a response.
+[2025-07-15 17:14:05,882] [INFO] [myapp] 📤 Final answer ready.
+[2025-07-15 17:14:05,883] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 526
+[2025-07-15 17:14:31,846] [INFO] [myapp] 📥 Processing user query: 'Compare the candidate’s crop recommendation system to the multilingual app’s Gen AI implementation.' for PDF ID: 54
+[2025-07-15 17:14:31,846] [INFO] [myapp] ⚙️ Generating answer for query: 'Compare the candidate’s crop recommendation system to the multilingual app’s Gen AI implementation.'
+[2025-07-15 17:14:31,846] [INFO] [myapp] 🔍 Starting semantic search for query: 'Compare the candidate’s crop recommendation system to the multilingual app’s Gen AI implementation.' on PDF ID: 54
+[2025-07-15 17:14:32,806] [INFO] [myapp] ✅ Found 8 relevant matches.
+[2025-07-15 17:14:32,807] [INFO] [myapp] 📚 Extracted 8 usable chunks.
+[2025-07-15 17:14:35,195] [INFO] [myapp] ✅ Gemini returned a response.
+[2025-07-15 17:14:35,195] [INFO] [myapp] 📤 Final answer ready.
+[2025-07-15 17:14:35,196] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 1135
+[2025-07-15 17:15:09,404] [INFO] [myapp] 📥 Processing user query: 'hat makes their skills in LLMs, LangChain, and NLP complementary?' for PDF ID: 54
+[2025-07-15 17:15:09,404] [INFO] [myapp] ⚙️ Generating answer for query: 'hat makes their skills in LLMs, LangChain, and NLP complementary?'
+[2025-07-15 17:15:09,404] [INFO] [myapp] 🔍 Starting semantic search for query: 'hat makes their skills in LLMs, LangChain, and NLP complementary?' on PDF ID: 54
+[2025-07-15 17:15:09,979] [INFO] [myapp] ✅ Found 8 relevant matches.
+[2025-07-15 17:15:09,979] [INFO] [myapp] 📚 Extracted 8 usable chunks.
+[2025-07-15 17:15:11,840] [INFO] [myapp] ✅ Gemini returned a response.
+[2025-07-15 17:15:11,840] [INFO] [myapp] 📤 Final answer ready.
+[2025-07-15 17:15:11,841] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 745
+[2025-07-15 17:16:14,220] [INFO] [myapp] 📥 Processing user query: 'dentify any potential gaps in the candidate’s full‑stack stack (frontend/backend) experience.' for PDF ID: 54
+[2025-07-15 17:16:14,220] [INFO] [myapp] ⚙️ Generating answer for query: 'dentify any potential gaps in the candidate’s full‑stack stack (frontend/backend) experience.'
+[2025-07-15 17:16:14,220] [INFO] [myapp] 🔍 Starting semantic search for query: 'dentify any potential gaps in the candidate’s full‑stack stack (frontend/backend) experience.' on PDF ID: 54
+[2025-07-15 17:16:20,702] [INFO] [myapp] ✅ Found 8 relevant matches.
+[2025-07-15 17:16:20,702] [INFO] [myapp] 📚 Extracted 8 usable chunks.
+[2025-07-15 17:16:22,618] [INFO] [myapp] ✅ Gemini returned a response.
+[2025-07-15 17:16:22,619] [INFO] [myapp] 📤 Final answer ready.
+[2025-07-15 17:16:22,620] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 810
+[2025-07-15 17:17:10,663] [INFO] [myapp] 📥 Processing user query: 'Suggest three ways to further strengthen their profile for an AI engineering role.' for PDF ID: 54
+[2025-07-15 17:17:10,663] [INFO] [myapp] ⚙️ Generating answer for query: 'Suggest three ways to further strengthen their profile for an AI engineering role.'
+[2025-07-15 17:17:10,663] [INFO] [myapp] 🔍 Starting semantic search for query: 'Suggest three ways to further strengthen their profile for an AI engineering role.' on PDF ID: 54
+[2025-07-15 17:17:11,432] [INFO] [myapp] ✅ Found 8 relevant matches.
+[2025-07-15 17:17:11,432] [INFO] [myapp] 📚 Extracted 8 usable chunks.
+[2025-07-15 17:17:15,925] [INFO] [myapp] ✅ Gemini returned a response.
+[2025-07-15 17:17:15,926] [INFO] [myapp] 📤 Final answer ready.
+[2025-07-15 17:17:15,927] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 1422
+[2025-07-15 17:18:35,016] [INFO] [myapp] 📥 Processing user query: 'How does the candidate’s combination of skills in LLMs, LangChain, and NLP uniquely qualify them to design an end-to-end RAG solution, and what potential gaps should they address?' for PDF ID: 54
+[2025-07-15 17:18:35,016] [INFO] [myapp] ⚙️ Generating answer for query: 'How does the candidate’s combination of skills in LLMs, LangChain, and NLP uniquely qualify them to design an end-to-end RAG solution, and what potential gaps should they address?'
+[2025-07-15 17:18:35,016] [INFO] [myapp] 🔍 Starting semantic search for query: 'How does the candidate’s combination of skills in LLMs, LangChain, and NLP uniquely qualify them to design an end-to-end RAG solution, and what potential gaps should they address?' on PDF ID: 54
+[2025-07-15 17:18:37,847] [INFO] [myapp] ✅ Found 8 relevant matches.
+[2025-07-15 17:18:37,847] [INFO] [myapp] 📚 Extracted 8 usable chunks.
+[2025-07-15 17:18:41,224] [INFO] [myapp] ✅ Gemini returned a response.
+[2025-07-15 17:18:41,224] [INFO] [myapp] 📤 Final answer ready.
+[2025-07-15 17:18:41,225] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 1880
+[2025-07-15 18:05:08,185] [INFO] [django.utils.autoreload] /home/asus/Downloads/project_new/backend/myapp/qa_utils.py changed, reloading.
+[2025-07-15 18:05:11,517] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-15 18:05:55,208] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 807
+[2025-07-15 18:08:09,596] [INFO] [django.utils.autoreload] /home/asus/Downloads/project_new/backend/myapp/qa_utils.py changed, reloading.
+[2025-07-15 18:08:13,012] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-15 18:10:22,434] [INFO] [django.utils.autoreload] /home/asus/Downloads/project_new/backend/myapp/qa_utils.py changed, reloading.
+[2025-07-15 18:10:23,780] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-15 18:11:56,142] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 1019
+[2025-07-15 18:13:00,500] [INFO] [django.server] "POST /api/upload/ HTTP/1.1" 200 65
+[2025-07-15 18:17:20,442] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 409
+[2025-07-15 18:18:33,951] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 470
+[2025-07-15 18:19:16,071] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 442
+[2025-07-15 18:19:51,986] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 443
+[2025-07-15 18:19:58,382] [INFO] [django.utils.autoreload] /home/asus/Downloads/project_new/backend/myapp/qa_utils.py changed, reloading.
+[2025-07-15 18:20:01,804] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-15 18:20:56,886] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 465
+[2025-07-15 18:21:07,340] [INFO] [django.utils.autoreload] /home/asus/Downloads/project_new/backend/myapp/qa_utils.py changed, reloading.
+[2025-07-15 18:21:10,678] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-15 18:22:33,557] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 465
+[2025-07-15 18:23:16,776] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 428
+[2025-07-15 18:23:49,930] [INFO] [django.utils.autoreload] /home/asus/Downloads/project_new/backend/myapp/qa_utils.py changed, reloading.
+[2025-07-15 18:23:53,246] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-15 18:24:23,745] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 383
+[2025-07-15 18:24:34,186] [INFO] [django.utils.autoreload] /home/asus/Downloads/project_new/backend/myapp/qa_utils.py changed, reloading.
+[2025-07-15 18:24:37,489] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-15 18:25:05,722] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 376
+[2025-07-15 18:25:49,251] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 527
+[2025-07-15 18:25:59,588] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 524
+[2025-07-15 18:26:39,832] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 514
+[2025-07-15 18:27:22,339] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 452
+[2025-07-15 18:28:11,692] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 736
+[2025-07-15 18:28:38,111] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 717
+[2025-07-15 18:28:57,227] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 514
+[2025-07-15 18:30:13,858] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 668
+[2025-07-15 18:30:25,975] [INFO] [django.utils.autoreload] /home/asus/Downloads/project_new/backend/myapp/qa_utils.py changed, reloading.
+[2025-07-15 18:30:29,347] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-15 18:31:14,072] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 492
+[2025-07-15 18:31:55,135] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 730
+[2025-07-15 18:33:01,338] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 696
+[2025-07-15 18:34:36,332] [INFO] [django.utils.autoreload] /home/asus/Downloads/project_new/backend/myapp/qa_utils.py changed, reloading.
+[2025-07-15 18:34:39,658] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-15 18:35:17,000] [INFO] [django.utils.autoreload] /home/asus/Downloads/project_new/backend/myapp/qa_utils.py changed, reloading.
+[2025-07-15 18:35:18,326] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-15 18:35:46,258] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 288
+[2025-07-15 18:36:55,661] [INFO] [django.utils.autoreload] /home/asus/Downloads/project_new/backend/myapp/qa_utils.py changed, reloading.
+[2025-07-15 18:36:58,970] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-15 18:37:25,248] [INFO] [django.utils.autoreload] /home/asus/Downloads/project_new/backend/myapp/qa_utils.py changed, reloading.
+[2025-07-15 18:37:26,488] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-15 18:39:38,517] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 288
+[2025-07-15 18:40:26,235] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 228
+[2025-07-15 18:40:36,175] [INFO] [django.utils.autoreload] /home/asus/Downloads/project_new/backend/myapp/qa_utils.py changed, reloading.
+[2025-07-15 18:40:39,452] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-15 18:41:04,112] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 440
+[2025-07-15 18:43:36,041] [INFO] [django.utils.autoreload] /home/asus/Downloads/project_new/backend/myapp/pinecone.py changed, reloading.
+[2025-07-15 18:43:39,375] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-15 18:44:16,585] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-15 18:45:09,366] [INFO] [django.utils.autoreload] /home/asus/Downloads/project_new/backend/myapp/qa_utils.py changed, reloading.
+[2025-07-15 18:45:10,623] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-15 18:46:12,017] [ERROR] [django.request] Internal Server Error: /api/upload/
+Traceback (most recent call last):
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/django/core/handlers/exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/django/core/handlers/base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/django/views/decorators/csrf.py", line 65, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/django/views/generic/base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/rest_framework/views.py", line 515, in dispatch
+    response = self.handle_exception(exc)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/rest_framework/views.py", line 475, in handle_exception
+    self.raise_uncaught_exception(exc)
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/rest_framework/views.py", line 486, in raise_uncaught_exception
+    raise exc
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/rest_framework/views.py", line 512, in dispatch
+    response = handler(request, *args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/rest_framework/decorators.py", line 50, in handler
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/myapp/views.py", line 203, in upload_pdfs
+    chunks, _ = upsert_to_pinecone(pdf_instance.id, full_text)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/myapp/pinecone.py", line 52, in upsert_to_pinecone
+    index.upsert(vectors=vectors)
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/pinecone/utils/error_handling.py", line 30, in inner_func
+    raise e from e
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/pinecone/utils/error_handling.py", line 15, in inner_func
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/pinecone/db_data/index.py", line 212, in upsert
+    return self._upsert_batch(vectors, namespace, _check_type, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/pinecone/db_data/index.py", line 238, in _upsert_batch
+    return self._vector_api.upsert_vectors(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/pinecone/openapi_support/endpoint.py", line 102, in __call__
+    return self.callable(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/pinecone/core/openapi/db_data/api/vector_operations_api.py", line 675, in __upsert_vectors
+    return self.call_with_http_info(**kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/pinecone/openapi_support/endpoint.py", line 134, in call_with_http_info
+    return self.api_client.call_api(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/pinecone/openapi_support/api_client.py", line 306, in call_api
+    return self.__call_api(
+           ^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/pinecone/openapi_support/api_client.py", line 182, in __call_api
+    raise e
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/pinecone/openapi_support/api_client.py", line 170, in __call_api
+    response_data = self.request(
+                    ^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/pinecone/openapi_support/api_client.py", line 386, in request
+    return self.rest_client.POST(
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/pinecone/openapi_support/rest_utils.py", line 146, in POST
+    return self.request(
+           ^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/pinecone/openapi_support/rest_urllib3.py", line 267, in request
+    return raise_exceptions_or_return(r)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/pinecone/openapi_support/rest_utils.py", line 49, in raise_exceptions_or_return
+    raise PineconeApiException(http_resp=r)
+pinecone.exceptions.exceptions.PineconeApiException: (400)
+Reason: Bad Request
+HTTP response headers: HTTPHeaderDict({'Date': 'Tue, 15 Jul 2025 18:46:04 GMT', 'Content-Type': 'application/json', 'Content-Length': '103', 'Connection': 'keep-alive', 'x-pinecone-request-latency-ms': '4954', 'x-pinecone-request-id': '5004424331545803743', 'x-envoy-upstream-service-time': '33', 'server': 'envoy'})
+HTTP response body: {"code":3,"message":"Vector dimension 768 does not match the dimension of the index 1024","details":[]}
+
+[2025-07-15 18:46:12,020] [ERROR] [django.server] "POST /api/upload/ HTTP/1.1" 500 277362
+[2025-07-15 18:46:35,638] [INFO] [django.utils.autoreload] /home/asus/Downloads/project_new/backend/myapp/qa_utils.py changed, reloading.
+[2025-07-15 18:46:36,918] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-15 18:47:57,338] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-15 18:52:24,780] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-15 18:58:13,996] [INFO] [django.utils.autoreload] /home/asus/Downloads/project_new/backend/myapp/qa_utils.py changed, reloading.
+[2025-07-15 18:58:15,164] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-15 18:59:14,470] [INFO] [django.server] "POST /api/upload/ HTTP/1.1" 200 65
+[2025-07-15 18:59:49,442] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 258
+[2025-07-15 19:00:35,126] [INFO] [django.server] "POST /api/upload/ HTTP/1.1" 200 65
+[2025-07-15 19:01:25,191] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 170
+[2025-07-15 19:01:39,103] [INFO] [django.utils.autoreload] /home/asus/Downloads/project_new/backend/myapp/qa_utils.py changed, reloading.
+[2025-07-15 19:01:40,372] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-15 19:02:42,706] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 598
+[2025-07-15 19:03:19,163] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 465
+[2025-07-15 19:04:01,370] [INFO] [django.utils.autoreload] /home/asus/Downloads/project_new/backend/myapp/pinecone.py changed, reloading.
+[2025-07-15 19:04:04,694] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-15 19:05:04,186] [INFO] [django.server] "POST /api/upload/ HTTP/1.1" 200 65
+[2025-07-15 19:05:17,026] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 258
+[2025-07-15 19:05:36,669] [INFO] [django.utils.autoreload] /home/asus/Downloads/project_new/backend/myapp/qa_utils.py changed, reloading.
+[2025-07-15 19:05:37,901] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-15 19:06:09,916] [INFO] [django.utils.autoreload] /home/asus/Downloads/project_new/backend/myapp/qa_utils.py changed, reloading.
+[2025-07-15 19:06:11,825] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-15 19:06:50,587] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 411
+[2025-07-15 19:07:46,446] [INFO] [django.server] "POST /api/upload/ HTTP/1.1" 200 65
+[2025-07-15 19:08:04,453] [ERROR] [myapp] Error generating response from Gemini: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 56
+}
+]
+Traceback (most recent call last):
+  File "/home/asus/Downloads/project_new/backend/myapp/qa_utils.py", line 82, in generate_answer
+    response = gemini_model.generate_content(prompt)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/google/generativeai/generative_models.py", line 331, in generate_content
+    response = self._client.generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/generative_service/client.py", line 835, in generate_content
+    response = rpc(
+               ^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/google/api_core/gapic_v1/method.py", line 131, in __call__
+    return wrapped_func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/google/api_core/retry/retry_unary.py", line 294, in retry_wrapped_func
+    return retry_target(
+           ^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/google/api_core/retry/retry_unary.py", line 156, in retry_target
+    next_sleep = _retry_error_helper(
+                 ^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/google/api_core/retry/retry_base.py", line 214, in _retry_error_helper
+    raise final_exc from source_exc
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/google/api_core/retry/retry_unary.py", line 147, in retry_target
+    result = target()
+             ^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/google/api_core/timeout.py", line 130, in func_with_timeout
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/google/api_core/grpc_helpers.py", line 78, in error_remapped_callable
+    raise exceptions.from_grpc_error(exc) from exc
+google.api_core.exceptions.ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 56
+}
+]
+[2025-07-15 19:08:04,461] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 840
+[2025-07-16 18:05:21,134] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-16 18:20:21,426] [INFO] [django.server] "POST /api/upload/ HTTP/1.1" 200 65
+[2025-07-16 18:23:47,958] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 416
+[2025-07-16 18:24:37,518] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 444
+[2025-07-16 18:25:24,884] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 418
+[2025-07-16 18:26:45,630] [INFO] [django.utils.autoreload] /home/asus/Downloads/project_new/backend/myapp/qa_utils.py changed, reloading.
+[2025-07-16 18:26:49,147] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-16 18:27:20,789] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 377
+[2025-07-16 18:28:09,697] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 364
+[2025-07-16 18:29:18,241] [INFO] [django.utils.autoreload] /home/asus/Downloads/project_new/backend/myapp/qa_utils.py changed, reloading.
+[2025-07-16 18:29:21,590] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-16 18:34:02,057] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 453
+[2025-07-16 18:45:45,660] [ERROR] [myapp] Error generating response from Gemini: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 14
+}
+]
+Traceback (most recent call last):
+  File "/home/asus/Downloads/project_new/backend/myapp/qa_utils.py", line 82, in generate_answer
+    response = gemini_model.generate_content(prompt)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/google/generativeai/generative_models.py", line 331, in generate_content
+    response = self._client.generate_content(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/google/ai/generativelanguage_v1beta/services/generative_service/client.py", line 835, in generate_content
+    response = rpc(
+               ^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/google/api_core/gapic_v1/method.py", line 131, in __call__
+    return wrapped_func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/google/api_core/retry/retry_unary.py", line 294, in retry_wrapped_func
+    return retry_target(
+           ^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/google/api_core/retry/retry_unary.py", line 156, in retry_target
+    next_sleep = _retry_error_helper(
+                 ^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/google/api_core/retry/retry_base.py", line 214, in _retry_error_helper
+    raise final_exc from source_exc
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/google/api_core/retry/retry_unary.py", line 147, in retry_target
+    result = target()
+             ^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/google/api_core/timeout.py", line 130, in func_with_timeout
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/asus/Downloads/project_new/backend/env/lib/python3.12/site-packages/google/api_core/grpc_helpers.py", line 78, in error_remapped_callable
+    raise exceptions.from_grpc_error(exc) from exc
+google.api_core.exceptions.ResourceExhausted: 429 You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. [violations {
+  quota_metric: "generativelanguage.googleapis.com/generate_content_free_tier_requests"
+  quota_id: "GenerateRequestsPerDayPerProjectPerModel-FreeTier"
+  quota_dimensions {
+    key: "model"
+    value: "gemini-1.5-flash"
+  }
+  quota_dimensions {
+    key: "location"
+    value: "global"
+  }
+  quota_value: 50
+}
+, links {
+  description: "Learn more about Gemini API quotas"
+  url: "https://ai.google.dev/gemini-api/docs/rate-limits"
+}
+, retry_delay {
+  seconds: 14
+}
+]
+[2025-07-16 18:45:45,664] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 914
+[2025-07-16 18:51:42,591] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-16 18:53:22,139] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 479
+[2025-07-16 18:54:03,212] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 473
+[2025-07-16 18:55:21,735] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 491
+[2025-07-16 18:57:58,020] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 624
+[2025-07-16 18:58:50,659] [INFO] [django.utils.autoreload] /home/asus/Downloads/project_new/backend/myapp/qa_utils.py changed, reloading.
+[2025-07-16 18:58:54,083] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-16 18:59:11,902] [INFO] [django.utils.autoreload] /home/asus/Downloads/project_new/backend/myapp/qa_utils.py changed, reloading.
+[2025-07-16 18:59:13,170] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-07-16 19:02:16,565] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 436
+[2025-07-16 19:03:13,210] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 433
+[2025-07-16 19:04:06,234] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 490
+[2025-07-16 19:05:20,166] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 717
+[2025-07-16 19:07:04,268] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 571
+[2025-07-16 19:09:27,220] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 668
+[2025-07-16 19:10:25,634] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 887
