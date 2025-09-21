@@ -717,3 +717,27 @@ google.api_core.exceptions.ResourceExhausted: 429 You exceeded your current quot
 [2025-07-16 19:07:04,268] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 571
 [2025-07-16 19:09:27,220] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 668
 [2025-07-16 19:10:25,634] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 887
+[2025-08-17 17:09:10,954] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-08-17 17:10:08,260] [INFO] [django.server] "POST /api/upload/ HTTP/1.1" 200 65
+[2025-08-17 17:10:21,813] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 844
+[2025-08-17 17:12:15,526] [INFO] [django.server] "POST /api/upload/ HTTP/1.1" 200 65
+[2025-08-17 17:25:38,907] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 836
+[2025-08-17 17:32:10,061] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 416
+[2025-08-17 17:33:11,909] [INFO] [django.server] "POST /api/ask/ HTTP/1.1" 200 553
+[2025-09-17 18:56:55,326] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-09-17 18:57:15,166] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-09-17 18:57:28,450] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-09-17 18:57:50,451] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-09-17 18:58:07,669] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-09-17 18:58:57,971] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-09-21 17:12:07,194] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-09-21 17:16:01,150] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-09-21 17:59:09,995] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-09-21 18:07:05,888] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-09-21 18:07:37,376] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-09-21 18:07:59,998] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-09-21 18:08:27,429] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-09-21 18:09:39,746] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-09-21 18:23:22,467] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-09-21 18:30:13,303] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader
+[2025-09-21 18:31:42,589] [INFO] [django.utils.autoreload] Watching for file changes with StatReloader

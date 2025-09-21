@@ -59,11 +59,11 @@ QUESTION:
 {query}
 
 ANSWER INSTRUCTIONS:
-- Base your answer ONLY on the document context.
-- If the document does not include enough information, say: "Not present in the document."
-- Do NOT make assumptions or hallucinate facts.
+- First, try to base your answer ONLY on the document context.
+- If the document does not include enough information, then say: "Not present in the document. Based on my knowledge, ..." and provide the best possible answer.
+- Do NOT hallucinate facts unrelated to the question.
 - Answer clearly and concisely in 3–5 sentences.
-- answer in list if asked for list
+- If the question asks for a list, answer in a list format.
 - Use bullet points if the question asks for a list.
 - Avoid citing chunk numbers or section labels.
 

@@ -8,11 +8,11 @@ from django.conf import settings
 
 # Initialize Pinecone
 pc = Pinecone(api_key=settings.PINECONE_API_KEY)
-INDEX_NAME = "chats"
+INDEX_NAME = "chatsnew"
 if INDEX_NAME not in pc.list_indexes().names():
     pc.create_index(
         name=INDEX_NAME,
-        dimension=768,
+        dimension=1024,
         metric="cosine",
         spec=ServerlessSpec(cloud="aws", region="us-east-1")
     )
@@ -20,8 +20,8 @@ if INDEX_NAME not in pc.list_indexes().names():
 index = pc.Index(INDEX_NAME)
 
 # Load embedding model
-embedding_model = SentenceTransformer("all-mpnet-base-v2")  # 768-dim output
-
+# embedding_model = SentenceTransformer("all-mpnet-base-v2")  # 768-dim output
+embedding_model = SentenceTransformer("intfloat/e5-base-v2")
 def upsert_to_pinecone(pdf_id, full_text):
     # Step 1: Split into chunks
     splitter = RecursiveCharacterTextSplitter(
