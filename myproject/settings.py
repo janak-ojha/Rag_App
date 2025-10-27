@@ -95,16 +95,27 @@ WSGI_APPLICATION = 'myproject.wsgi.application'
 #     }
 # }
 
+#DATABASES = {
+#    'default': {
+#        'ENGINE': 'django.db.backends.postgresql',
+#        'NAME': 'dbapp',          # your DB name
+#        'USER': 'myuser',        # your DB username
+#        'PASSWORD': 'jkojha',# your DB password
+#        'HOST': 'localhost',     # or IP address
+#        'PORT': '5432',          # default PostgreSQL port
+#    }
+#}
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql',
-        'NAME': 'dbapp',          # your DB name
-        'USER': 'myuser',        # your DB username
-        'PASSWORD': 'jkojha',# your DB password
-        'HOST': 'localhost',     # or IP address
-        'PORT': '5432',          # default PostgreSQL port
+        'NAME': 'newdb',
+        'USER': 'myuser',
+        'PASSWORD': 'StrongNewPassword123!',
+        'HOST': 'localhost',
+        'PORT': '5432',
     }
 }
+
 
 
 EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
